@@ -1,2 +1,2 @@
-# [Home](https://github.com/cmanoj78/Python/wiki)
-## [Python Learning Resources](https://github.com/cmanoj78/Python/wiki/Python-Learning-Resources)
+[Home](https://github.com/cmanoj78/Python/wiki)
+   [Python Learning Resources](https://github.com/cmanoj78/Python/wiki/Python-Learning-Resources)
