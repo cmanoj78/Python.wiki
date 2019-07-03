@@ -12,7 +12,6 @@
    * [LinuxJournal 1](https://www.linuxjournal.com/content/introducing-mypy-experimental-optional-static-type-checker-python)
    * [LinuxJournal 2](https://www.linuxjournal.com/content/pythons-mypy-advanced-usage)
    * [MyPy Site](http://mypy-lang.org/)
-   * [MyPy Site](http://mypy-lang.org/)
 
 
 ***
